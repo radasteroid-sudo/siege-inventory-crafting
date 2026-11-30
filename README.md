@@ -7,7 +7,7 @@ Catapults and ballistae built at the Siege Table no longer spawn as entities nex
 ## Requirements
 
 - Minecraft 1.20.1 with Forge 47.x
-- Siege Weapons 0.2.x (required, not included)
+- Siege Weapons (by talhanation)
 
 ## Install
 
