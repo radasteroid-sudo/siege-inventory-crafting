@@ -41,3 +41,5 @@ Please use the issue tracker of this repository. Do not report problems with thi
 - Not affiliated with or endorsed by talhanation. Siege Weapons is not included.
 - Created with AI assistance (Claude by Anthropic).
 - Licensed under the MIT License (see `LICENSE`).
+
+[Modrinth Mod here](https://modrinth.com/mod/siege-items)
